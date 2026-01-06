@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>purchased</key>
+		<false/>
+		<key>name</key>
+		<string>The Brave Little Squirrel</string>
+		<key>desc</key>
+		<string>A small squirrel overcomes his fears to save his forest friends.</string>
+		<key>content</key>
+		<string>Once upon a time in a lush forest, there was a brave little squirrel named Sammy. One day, a fire broke out in the forest, and all the animals were scared. Sammy, though small, was determined to help. He quickly gathered his friends and led them to a safe place by the river. Sammy&apos;s bravery saved many lives that day, and he became a hero in the forest. From then on, everyone knew that even the smallest creatures could make a big difference.</string>
+	</dict>
+	<dict>
+		<key>purchased</key>
+		<false/>
+		<key>name</key>
+		<string>The Magic Paintbrush</string>
+		<key>desc</key>
+		<string>A young girl discovers a magical paintbrush that brings her drawings to life.</string>
+		<key>content</key>
+		<string>In a quiet village, a little girl named Lily loved to paint. One day, she found an old paintbrush in her attic. As she painted a beautiful bird, it suddenly flew off the paper! Lily realized the paintbrush was magical. She painted flowers, animals, and even a rainbow, bringing joy to her village. But she knew she had to use the paintbrush wisely. Lily decided to paint a beautiful garden for everyone to enjoy, and it became the happiest place in the village.</string>
+	</dict>
+	<dict>
+		<key>purchased</key>
+		<false/>
+		<key>name</key>
+		<string>The Lost Puppy</string>
+		<key>desc</key>
+		<string>A lost puppy finds his way home with the help of some new friends.</string>
+		<key>content</key>
+		<string>Buddy, a small puppy, got lost while chasing a butterfly. Scared and alone, he wandered through the woods. Along the way, he met a wise owl, a friendly rabbit, and a gentle deer. They all helped Buddy find his way back home. When Buddy finally saw his house, he barked with joy. His family was overjoyed to see him, and Buddy learned the importance of staying close to home and the value of friendship.</string>
+	</dict>
+	<dict>
+		<key>purchased</key>
+		<false/>
+		<key>name</key>
+		<string>The Enchanted Garden</string>
+		<key>desc</key>
+		<string>Two siblings discover a hidden garden filled with magical creatures.</string>
+		<key>content</key>
+		<string>Sophie and Jack loved exploring. One sunny day, they stumbled upon a hidden garden behind their house. To their amazement, the garden was filled with magical creatures like fairies, talking flowers, and a wise old tree. The creatures welcomed them and showed them the wonders of the garden. Sophie and Jack promised to keep the garden a secret and visited often, learning about kindness, nature, and the magic of the world around them.</string>
+	</dict>
+	<dict>
+		<key>purchased</key>
+		<false/>
+		<key>name</key>
+		<string>The Little Star</string>
+		<key>desc</key>
+		<string>A little star learns that everyone has a special place in the universe.</string>
+		<key>content</key>
+		<string>In the night sky, there was a little star named Twinkle who felt small and unimportant. One night, the Moon told Twinkle that every star has a special place in the universe. Twinkle started to shine brighter, realizing that her light helped guide travelers and made the night sky beautiful. Twinkle learned that no matter how small you are, you can make a big difference. From then on, Twinkle shone brightly, proud of her place in the sky.</string>
+	</dict>
+	<dict>
+		<key>purchased</key>
+		<false/>
+		<key>name</key>
+		<string>The Helpful Elf</string>
+		<key>desc</key>
+		<string>An elf helps a family prepare for a joyful holiday season.</string>
+		<key>content</key>
+		<string>In a cozy little house, an elf named Elvin lived secretly. As the holiday season approached, Elvin saw the family struggling to prepare. He decided to help. Each night, Elvin would bake cookies, decorate the tree, and wrap presents. When the family woke up, they were amazed at the holiday magic. On Christmas Eve, they left a note thanking the mysterious helper. Elvin felt happy knowing he had brought joy to the family, and they had the best holiday ever.</string>
+	</dict>
+	<dict>
+		<key>purchased</key>
+		<false/>
+		<key>name</key>
+		<string>The Curious Kitten</string>
+		<key>desc</key>
+		<string>A curious kitten goes on an adventure and learns about the world beyond her home.</string>
+		<key>content</key>
+		<string>Mittens, a curious kitten, loved to explore. One day, she ventured beyond her garden and found herself in a big, bustling city. She met friendly pigeons, playful dogs, and even a wise old cat who showed her the city&apos;s wonders. After a day of adventure, Mittens realized she missed her cozy home. With the help of her new friends, she found her way back. Mittens learned that adventures are fun, but there&apos;s no place like home.</string>
+	</dict>
+	<dict>
+		<key>purchased</key>
+		<false/>
+		<key>name</key>
+		<string>The Friendly Dragon</string>
+		<key>desc</key>
+		<string>A dragon befriends a village and helps them solve their problems.</string>
+		<key>content</key>
+		<string>In a faraway land, a dragon named Draco lived in a cave near a village. The villagers were scared of him, but Draco was kind-hearted. One day, the village faced a drought, and crops began to wither. Draco decided to help. He flew to a distant mountain and used his powers to bring rain clouds back to the village. The villagers were grateful and realized Draco was their friend. From that day on, Draco and the villagers lived in harmony, helping each other whenever needed.</string>
+	</dict>
+</array>
+</plist>

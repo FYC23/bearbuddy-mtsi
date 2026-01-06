@@ -1,0 +1,5 @@
+openai
+websockets
+playsound
+RPi.GPIO
+pygame
